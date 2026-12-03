@@ -4,7 +4,7 @@
 
 예를 들어 글자가 작아 일정을 읽기 어려운 학생은 설정에서 글자 크기와 대비를 조정한 뒤 일정으로 돌아옵니다. 읽어주기나 음성 입력을 이용하고, 복습할 날짜까지 그 자리에서 정할 수 있습니다.
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/unknownamed@86bd8167728128003c5494812b090fdb25d82b1b/assets/sagaksagak-desktop-demo.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="실제 배포 시연 · 접근성 설정, 학습 일정, 칸반 상태 변경"></a>
+<img src="docs/demo/walkthrough.gif" width="700" alt="실제 배포 시연 · 접근성 설정, 학습 일정, 칸반 상태 변경">
 
 [시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/unknownamed@86bd8167728128003c5494812b090fdb25d82b1b/assets/sagaksagak-desktop-demo.mp4) · 실제 배포 시연 · 접근성 설정, 학습 일정, 칸반 상태 변경
 
