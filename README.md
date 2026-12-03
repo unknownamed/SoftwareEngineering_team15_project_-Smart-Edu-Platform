@@ -10,7 +10,22 @@
 
 [팀 발표 영상 · 접근성 시연부터](https://www.youtube.com/watch?v=_CGbutTUGhk&t=380s) · [서비스 체험](https://sagaksagak-smart-edu.vercel.app/)
 
-## 어떤 점을 바꿨나요?
+## 학생의 하루로 보는 사각사각
+
+| 학생이 하려는 일 | 앱에서 할 수 있는 일 |
+| --- | --- |
+| 오늘 할 공부 정하기 | 일정에 시험과 복습 날짜를 적고, 과제 보드에서 할 일과 진행 중인 일을 구분합니다. |
+| 한 과목에 집중하기 | 집중 타이머를 켜고 학습 시간을 관리합니다. 학습 통계 화면에서는 활동 기록을 돌아봅니다. |
+| 공부한 내용을 다시 꺼내기 | 노트와 퀴즈로 복습하고 AI 학습 화면에서 학습 도구를 엽니다. |
+| 친구와 목표 공유하기 | 협동 퀘스트와 보스 레이드는 친구와 함께 참여하는 별도 학습 활동입니다. |
+
+위 영상에서는 접근성 설정, 일정, 과제 보드의 실제 화면을 볼 수 있습니다. 로컬 PostgreSQL에서 시연용 학생을 가입시키고 로그인한 뒤, 새 과제를 등록해 ‘할 일 → 진행 중 → 완료’로 옮겼습니다. 다시 조회해 완료 상태가 유지되는지 확인했습니다. 백엔드 테스트 548개와 DB 연결 테스트도 통과했습니다. 협동 활동과 AI 응답은 이 시연에 포함되지 않습니다. [일정](src/frontend/src/screens/ScheduleScreen.js) · [과제 보드](src/frontend/src/screens/TaskBoardScreen.js) · [집중 타이머](src/frontend/src/screens/FocusTimerScreen.js) · [협동 퀘스트](src/frontend/src/screens/CollaborativeQuestScreen.js)
+
+<img src="docs/demo/student-kanban.png" width="760" alt="시연 학생의 칸반 보드. 할 일 0건, 진행 중 0건, 완료 1건">
+
+**시연 학생의 칸반.** 새 계정으로 로그인해 [학습 대시보드](docs/demo/student-home.png)에서 ‘칸반 열기’를 눌렀습니다. 앞서 완료한 과제 한 건이 오른쪽 완료 열의 집계에 남아 있습니다.
+
+## 황대겸이 맡은 접근성과 복습 알림
 
 | 사용자가 하는 일 | 앱에서 달라지는 점 |
 | --- | --- |
